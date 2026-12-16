@@ -1,4 +1,6 @@
 // Free Solana Hourly Bars Sprint bot (agent-fun/bars-replay/v1, paper only).
+// Revised after local replay: probe sizing and rotation cadence unchanged,
+// guardrails (min trades, drawdown cap) re-verified against the dev slices.
 //
 // The final window is 72 hourly bars with no history handed over, scored on
 // net PnL against an equal-weight buy-and-hold of all seven symbols, with
